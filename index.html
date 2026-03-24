@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Signal Encoding Simulator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="wrapper">
+  <header>
+    <div class="header-badge">Chapter 4 ◆ Signal Encoding Techniques</div>
+    <h1>Digital Signal<br>Encoding Simulator</h1>
+    <p>NRZ-L ◆ NRZ-I ◆ AMI ◆ Pseudoternary ◆ Manchester ◆ Differential Manchester ◆ B8ZS ◆ HDB3</p>
+  </header>
+
+  <div class="input-panel">
+    <div class="input-group">
+      <label for="bitInput">8-bit Binary Input</label>
+      <input
+        type="number"
+        id="bitInput"
+        maxlength="8"
+        autocomplete="off"
+        spellcheck="false"
+      />
+    </div>
+    <button class="btn-generate" id="btnGenerate">Generate →</button>
+    <p class="error-msg" id="errorMsg">!!! Input must be exactly 8 bits containing only 0s and 1s</p>
+  </div>
+
+  <div class="legend">
+    <span class="legend-title">LEGEND:</span>
+    <div class="legend-item">
+      <div class="legend-swatch swatch-pos"></div>
+      <span class="legend-label-pos">+V (HIGH)</span>
+    </div>
+    <div class="legend-item">
+      <div class="legend-swatch swatch-zero"></div>
+      <span class="legend-label-zero">0 (ZERO)</span>
+    </div>
+    <div class="legend-item">
+      <div class="legend-swatch swatch-neg"></div>
+      <span class="legend-label-neg">−V (LOW)</span>
+    </div>
+  </div>
+
+  <div id="output">
+    <div class="empty-state">
+      <svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <polyline
+          points="4,32 10,20 16,32 22,14 28,32 34,10 40,32 44,24"
+          stroke="#4a7fa5"
+          stroke-width="2"
+          fill="none"
+          stroke-linejoin="round"
+          stroke-linecap="round"
+        />
+      </svg>
+      <p>Enter an 8-bit binary string and click Generate</p>
+    </div>
+  </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
